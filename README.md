@@ -7,7 +7,7 @@ I'm Managing Director of [Ignite London](https://ignite-london.co), an equity-fr
 ## How I got here
 
 - **Founder.** I built and sold my own startup, so I know what the other side of the table feels like.
-- **AWS.** I built the AWS startup programme.
+- **AWS.** I was part of the team that built and launched the first AWS startup accelerator programme in EMEA.
 - **Intel Ignite.** I led it in London as Managing Director, working with deep-tech founders every day.
 - **Ignite London.** I started it in late 2024 to keep doing the part I love most: helping founders in person.
 
